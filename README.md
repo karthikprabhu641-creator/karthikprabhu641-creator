@@ -1,68 +1,112 @@
 <div align="center">
 
-# Hi, I'm KARTHIK 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,45:17153B,100:075985&height=260&section=header&text=KARTHIK&fontSize=82&fontColor=E0F2FE&fontAlignY=38&desc=BUILDING%20DIGITAL%20WORLDS&descSize=15&descAlignY=59&descColor=67E8F9&animation=fadeIn" width="100%" alt="Cinematic blue and violet header reading KARTHIK — Building Digital Worlds" />
 
-### Creative Developer · Web Builder · Always Learning
+<br />
 
-[![GitHub followers](https://img.shields.io/github/followers/karthikprabhu641-creator?style=for-the-badge&logo=github&color=7C3AED)](https://github.com/karthikprabhu641-creator?tab=followers)
-[![Profile views](https://komarev.com/ghpvc/?username=karthikprabhu641-creator&style=for-the-badge&color=7C3AED&label=PROFILE+VIEWS)](https://github.com/karthikprabhu641-creator)
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2800&pause=900&color=67E8F9&center=true&vCenter=true&width=680&lines=CREATIVE+DEVELOPER;WEB+EXPERIMENTER;TURNING+IDEAS+INTO+INTERACTIVE+EXPERIENCES" alt="Creative developer · Web experimenter · Turning ideas into interactive experiences" />
 
-</div>
+<br /><br />
 
-I build interactive web experiences, useful tools, and small experiments that turn ideas into polished products. I enjoy working across the stack and learning something new with every project.
-
-- 🔭 Building web apps and interactive experiences
-- 🌱 Exploring modern frontend and full-stack development
-- 🎮 Interested in 3D experiences, games, and creative interfaces
-- 🤝 Open to collaborating on useful and imaginative projects
-
-## 🚀 Featured Projects
-
-| Project | Description | Stack |
-|---|---|---|
-| [**Toolnest**](https://toolnest-topaz.vercel.app) | A collection of useful web tools | JavaScript |
-| [**Hari-Fly**](https://hari-fly.vercel.app) | Interactive web project deployed on Vercel | JavaScript |
-| [**VOID-RUNNER**](https://github.com/karthikprabhu641-creator/VOID-RUNNER) | A gameplay and design experiment | JavaScript |
-| [**3Dname.js**](https://3d-model-seven-virid.vercel.app) | An orbital 3D gallery and interactive 3D model experience | TypeScript, Three.js |
-| [**FEMRS**](https://github.com/karthikprabhu641-creator/FEMRS) | Full-stack project using TypeScript | TypeScript |
-| [**EMO Portfolio**](https://myportfolio-khaki-eta.vercel.app) | A distinctive personal portfolio | TypeScript |
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+<a href="#selected-work">SELECTED WORK</a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="#the-toolkit">THE TOOLKIT</a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="#around-the-code">AROUND THE CODE</a>
 
 </div>
 
-## 📊 GitHub Activity
+<br />
+
+## A little about what I make
+
+I like the moment a good idea becomes something you can explore. I build across the web—from useful tools and expressive interfaces to interactive 3D experiments—with curiosity, care, and a bias toward making things real.
+
+> **Current orbit:** creative web development · interactive 3D · ideas worth shipping
+
+## Selected work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 01 / Toolnest
+**Useful tools, gathered in one place.**
+
+A live JavaScript project focused on practical web utilities.
+
+[OPEN PROJECT ↗](https://toolnest-topaz.vercel.app) &nbsp;·&nbsp; [SOURCE](https://github.com/karthikprabhu641-creator/toolnest)
+
+</td>
+<td width="50%" valign="top">
+
+### 02 / 3Dname.js
+**A gallery made to be explored.**
+
+An interactive Three.js experience featuring an animated solar system and a detailed wind-swept tree scene.
+
+[ENTER THE GALLERY ↗](https://3d-model-seven-virid.vercel.app) &nbsp;·&nbsp; [SOURCE](https://github.com/karthikprabhu641-creator/3Dname.js)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 03 / Hari-Fly
+**A live web project in motion.**
+
+A JavaScript project, built and deployed on Vercel.
+
+[VISIT ↗](https://hari-fly.vercel.app) &nbsp;·&nbsp; [SOURCE](https://github.com/karthikprabhu641-creator/hari-fly)
+
+</td>
+<td width="50%" valign="top">
+
+### 04 / VOID-RUNNER
+**A small project with an expansive name.**
+
+A JavaScript experiment inspired by the open-ended possibilities of the web.
+
+[EXPLORE SOURCE ↗](https://github.com/karthikprabhu641-creator/VOID-RUNNER)
+
+</td>
+</tr>
+</table>
 
 <div align="center">
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=karthikprabhu641-creator&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
-
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=karthikprabhu641-creator&show_icons=true&theme=tokyonight&hide_border=true)](https://github.com/anuraghazra/github-readme-stats)
-
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=karthikprabhu641-creator&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/anuraghazra/github-readme-stats)
+More experiments live in the [full project archive ↗](https://github.com/karthikprabhu641-creator?tab=repositories).
 
 </div>
 
-## 🌐 Connect
+## The toolkit
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/karthikprabhu641-creator)
+<img src="https://img.shields.io/badge/JavaScript-111827?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+<img src="https://img.shields.io/badge/TypeScript-111827?style=flat-square&logo=typescript&logoColor=60A5FA" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Three.js-111827?style=flat-square&logo=threedotjs&logoColor=FFFFFF" alt="Three.js" />
+<img src="https://img.shields.io/badge/Python-111827?style=flat-square&logo=python&logoColor=FACC15" alt="Python" />
+<img src="https://img.shields.io/badge/HTML5-111827?style=flat-square&logo=html5&logoColor=FB923C" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS3-111827?style=flat-square&logo=css3&logoColor=60A5FA" alt="CSS3" />
+<img src="https://img.shields.io/badge/Git-111827?style=flat-square&logo=git&logoColor=F87171" alt="Git" />
 
 </div>
 
+## Around the code
+
 <div align="center">
 
-**Thanks for visiting — keep building!** ✨
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=karthikprabhu641-creator&bg_color=050816&color=C4B5FD&line=22D3EE&point=FFFFFF&area=true&area_color=312E81&hide_border=true&custom_title=THE%20BUILD%20LOG" width="100%" alt="GitHub contribution activity graph in a midnight blue and cyan theme" />
+
+<br />
+
+If something here sparks an idea, [say hello on GitHub ↗](https://github.com/karthikprabhu641-creator).
+
+<br /><br />
+
+*Curiosity in. Good things out.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:075985,55:17153B,100:050816&height=120&section=footer&animation=twinkling" width="100%" alt="" />
 
 </div>
