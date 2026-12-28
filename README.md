@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,45:17153B,100:075985&height=260&section=header&text=KARTHIK&fontSize=82&fontColor=E0F2FE&fontAlignY=38&desc=BUILDING%20DIGITAL%20WORLDS&descSize=15&descAlignY=59&descColor=67E8F9&animation=fadeIn" width="100%" alt="Cinematic blue and violet header reading KARTHIK — Building Digital Worlds" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:050816,45:17153B,100:075985&height=280&section=header&text=KARTHIK&fontFamily=Orbitron&fontSize=78&fontColor=E0F2FE&fontAlignY=38&desc=BUILDING%20DIGITAL%20WORLDS&descSize=15&descAlignY=59&descColor=67E8F9&stroke=22D3EE&strokeWidth=1&animation=twinkling" width="100%" alt="Animated blue and violet sci-fi header reading KARTHIK — Building Digital Worlds" />
 
 <br />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2800&pause=900&color=67E8F9&center=true&vCenter=true&width=680&lines=CREATIVE+DEVELOPER;WEB+EXPERIMENTER;TURNING+IDEAS+INTO+INTERACTIVE+EXPERIENCES" alt="Creative developer · Web experimenter · Turning ideas into interactive experiences" />
+<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=18&duration=2200&pause=650&color=67E8F9&center=true&vCenter=true&width=760&lines=%3E+CREATIVE+DEVELOPER;%3E+WEB+EXPERIMENTER;%3E+TURNING+IDEAS+INTO+INTERACTIVE+EXPERIENCES" alt="Animated terminal text: Creative developer, web experimenter, turning ideas into interactive experiences" />
 
 <br /><br />
 
@@ -65,7 +65,7 @@ A JavaScript project, built and deployed on Vercel.
 ### 04 / VOID-RUNNER
 **A small project with an expansive name.**
 
-A JavaScript experiment inspired by the open-ended possibilities of the web.
+A JavaScript project in my growing collection of experiments.
 
 [EXPLORE SOURCE ↗](https://github.com/karthikprabhu641-creator/VOID-RUNNER)
 
