@@ -36,6 +36,9 @@ jobs:
             dist/github-contribution-snake.svg?color_snake=%23ff6a00&color_dots=%23131313,%23331a0c,%237a350c,%23cc5500,%23ff7a00
             dist/github-contribution-snake-dark.svg?color_snake=%23ff6a00&color_dots=%23131313,%23331a0c,%237a350c,%23cc5500,%23ff7a00
 
+      - name: Transfer generated SVG ownership to runner
+        run: sudo chown "$(id -u):$(id -g)" dist/github-contribution-snake.svg dist/github-contribution-snake-dark.svg
+
       - name: Apply orange gradient and glow
         run: python .github/scripts/style-snake.py dist/github-contribution-snake.svg dist/github-contribution-snake-dark.svg
 
