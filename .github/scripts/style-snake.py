@@ -1,4 +1,5 @@
 from pathlib import Path
+import stat
 import sys
 
 
@@ -37,6 +38,7 @@ def style_svg(path: Path) -> None:
 
     svg = svg.replace("</style>", f"{SVG_STYLE}</style>", 1)
     svg = svg.replace("</svg>", f"{SVG_DEFS}</svg>", 1)
+    path.chmod(path.stat().st_mode | stat.S_IWUSR)
     path.write_text(svg, encoding="utf-8")
 
 

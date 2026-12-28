@@ -159,6 +159,10 @@ def text(x: int, y: int, value: str, size: int, color: str,
     )
 
 
+def day_label(value: int) -> str:
+    return f"{value} DAY" if value == 1 else f"{value} DAYS"
+
+
 def render_svg(stats: dict) -> str:
     width, height = 1200, 400
     parts = [
@@ -176,8 +180,8 @@ def render_svg(stats: dict) -> str:
 
     cards = [
         ("CONTRIBUTIONS", f"{stats['contributions']:,}", "12 MONTH WINDOW"),
-        ("CURRENT STREAK", f"{stats['current_streak']} DAYS", "ACTIVE RUN"),
-        ("LONGEST STREAK", f"{stats['longest_streak']} DAYS", "12 MONTH WINDOW"),
+        ("CURRENT STREAK", day_label(stats["current_streak"]), "ACTIVE RUN"),
+        ("LONGEST STREAK", day_label(stats["longest_streak"]), "12 MONTH WINDOW"),
         ("PUBLIC STARS", f"{stats['stars']:,}", "ACROSS OWNED REPOS"),
     ]
     card_y, card_w, card_h, gap = 58, 270, 94, 18
