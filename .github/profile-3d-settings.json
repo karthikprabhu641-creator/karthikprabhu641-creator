@@ -1,0 +1,17 @@
+{
+  "type": "normal",
+  "fileName": "profile-night-rainbow.svg",
+  "backgroundColor": "#080808",
+  "foregroundColor": "#FFFFFF",
+  "strongColor": "#FF741C",
+  "weakColor": "#999999",
+  "radarColor": "#FF4500",
+  "growingAnimation": true,
+  "contribColors": [
+    "#171717",
+    "#49200F",
+    "#85330F",
+    "#C84B14",
+    "#FF741C"
+  ]
+}
