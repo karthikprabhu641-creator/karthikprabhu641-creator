@@ -7,11 +7,11 @@
 <text x="1168" y="38" fill="#999999" font-family="Cascadia Code,Consolas,monospace" font-size="11" font-weight="400">KARTHIKPRABHU641-CREATOR</text>
 <rect x="32" y="58" width="270" height="94" rx="10" fill="#101010" stroke="#302016"/>
 <text x="48" y="83" fill="#999999" font-family="Cascadia Code,Consolas,monospace" font-size="10" font-weight="600">CONTRIBUTIONS</text>
-<text x="48" y="117" fill="#F5F1ED" font-family="Cascadia Code,Consolas,monospace" font-size="25" font-weight="700">259</text>
+<text x="48" y="117" fill="#F5F1ED" font-family="Cascadia Code,Consolas,monospace" font-size="25" font-weight="700">260</text>
 <text x="48" y="138" fill="#FF741C" font-family="Cascadia Code,Consolas,monospace" font-size="9" font-weight="500">12 MONTH WINDOW</text>
 <rect x="320" y="58" width="270" height="94" rx="10" fill="#101010" stroke="#302016"/>
 <text x="336" y="83" fill="#999999" font-family="Cascadia Code,Consolas,monospace" font-size="10" font-weight="600">CURRENT STREAK</text>
-<text x="336" y="117" fill="#F5F1ED" font-family="Cascadia Code,Consolas,monospace" font-size="25" font-weight="700">1 DAYS</text>
+<text x="336" y="117" fill="#F5F1ED" font-family="Cascadia Code,Consolas,monospace" font-size="25" font-weight="700">1 DAY</text>
 <text x="336" y="138" fill="#FF741C" font-family="Cascadia Code,Consolas,monospace" font-size="9" font-weight="500">ACTIVE RUN</text>
 <rect x="608" y="58" width="270" height="94" rx="10" fill="#101010" stroke="#302016"/>
 <text x="624" y="83" fill="#999999" font-family="Cascadia Code,Consolas,monospace" font-size="10" font-weight="600">LONGEST STREAK</text>
@@ -96,7 +96,7 @@
 <rect x="1088" y="265" width="8" height="65" rx="2" fill="#FF741C" opacity="0.74"/>
 <rect x="1099" y="228" width="8" height="102" rx="2" fill="#FF741C" opacity="0.99"/>
 <rect x="1110" y="236" width="8" height="94" rx="2" fill="#FF741C" opacity="0.93"/>
-<rect x="1121" y="312" width="8" height="18" rx="2" fill="#FF741C" opacity="0.42"/>
+<rect x="1121" y="310" width="8" height="20" rx="2" fill="#FF741C" opacity="0.44"/>
 <text x="560" y="347" fill="#999999" font-family="Cascadia Code,Consolas,monospace" font-size="9" font-weight="400">52 WEEKS AGO</text>
 <text x="1070" y="347" fill="#999999" font-family="Cascadia Code,Consolas,monospace" font-size="9" font-weight="400">NOW</text>
 </svg>
