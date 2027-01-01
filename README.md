@@ -1,7 +1,5 @@
 <div align="center">
 
-# KARTHIK
-
 <img src="./assets/typing.svg" width="900" alt="KARTHIK" />
 
 Engineering student and software developer focused on practical, thoughtful web applications.
