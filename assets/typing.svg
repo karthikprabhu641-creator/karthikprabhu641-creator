@@ -43,5 +43,5 @@
   </circle>
 
   <text x="450" y="122" text-anchor="middle" fill="url(#name)" stroke="#ff741c" stroke-opacity="0.35" stroke-width="0.6" filter="url(#glow)"
-        font-family="'Bodoni MT', Didot, 'Times New Roman', serif" font-size="92" font-weight="700" letter-spacing="16">KARTHIK</text>
+        font-family="'Segoe Script', 'Brush Script MT', 'Lucida Handwriting', cursive" font-size="78" font-weight="700" letter-spacing="8">KARTHIK</text>
 </svg>

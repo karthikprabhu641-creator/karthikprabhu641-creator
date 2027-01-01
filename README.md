@@ -2,15 +2,15 @@
 
 <img src="./assets/typing.svg" width="900" alt="KARTHIK" />
 
-Engineering student and software developer focused on practical, thoughtful web applications.
+<font face="Aptos, Segoe UI, Arial, sans-serif"><em>Engineering student and software developer focused on practical, thoughtful web applications.</em></font>
 
 [Toolnest](https://toolnest-topaz.vercel.app/) · [GitHub](https://github.com/karthikprabhu641-creator) · [Repositories](https://github.com/karthikprabhu641-creator?tab=repositories)
 
-## Technology Stack
+## <font face="Trebuchet MS, Arial, sans-serif">Technology Stack</font>
 
 <img src="https://skillicons.dev/icons?i=js,ts,python,html,css,react,nodejs,git&perline=8" alt="JavaScript, TypeScript, Python, HTML, CSS, React, Node.js, and Git" />
 
-## Contributions
+## <font face="Trebuchet MS, Arial, sans-serif">Contributions</font>
 
 <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="GitHub contribution profile" />
 
