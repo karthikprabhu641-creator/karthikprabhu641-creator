@@ -1,16 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="64" viewBox="0 0 900 64" role="img" aria-labelledby="title description">
-  <title id="title">Engineering student and software developer</title>
-  <desc id="description">An animated name and role displayed across a transparent background.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="180" viewBox="0 0 900 180" role="img" aria-labelledby="title description">
+  <title id="title">Karthik</title>
+  <desc id="description">Stylized animated name banner for Karthik.</desc>
   <defs>
-    <clipPath id="type-window">
-      <rect x="34" y="8" width="0" height="48">
-        <animate attributeName="width" values="0;0;620;620;0" keyTimes="0;0.08;0.5;0.86;1" dur="8s" repeatCount="indefinite" />
-      </rect>
-    </clipPath>
+    <linearGradient id="background" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080808">
+        <animate attributeName="stop-color" values="#080808;#17100d;#080808" dur="7s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="50%" stop-color="#1b120e">
+        <animate attributeName="stop-color" values="#1b120e;#2b160a;#1b120e" dur="7s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#080808">
+        <animate attributeName="stop-color" values="#080808;#17100d;#080808" dur="7s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+    <linearGradient id="name" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffb36b" />
+      <stop offset="45%" stop-color="#ffffff" />
+      <stop offset="55%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#ff741c" />
+      <animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0;-1 0" dur="5s" repeatCount="indefinite" />
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
   </defs>
-  <text x="34" y="42" clip-path="url(#type-window)" fill="#FF741C" font-family="Inter, Segoe UI, sans-serif" font-size="24" font-weight="600">ENGINEERING STUDENT · SOFTWARE DEVELOPER</text>
-  <rect x="34" y="17" width="9" height="31" rx="1" fill="#FF9A52">
-    <animate attributeName="x" values="34;34;654;654;34" keyTimes="0;0.08;0.5;0.86;1" dur="8s" repeatCount="indefinite" />
-    <animate attributeName="opacity" values="1;0;1" dur="0.85s" repeatCount="indefinite" />
-  </rect>
+
+  <rect width="900" height="180" rx="12" fill="url(#background)" />
+  <path d="M-120 150 C120 20 260 220 480 90 S760 30 1020 150" fill="none" stroke="#ff741c" stroke-opacity="0.12" stroke-width="2">
+    <animate attributeName="d" values="M-120 150 C120 20 260 220 480 90 S760 30 1020 150;M-120 90 C120 220 260 20 480 150 S760 210 1020 70;M-120 150 C120 20 260 220 480 90 S760 30 1020 150" dur="8s" repeatCount="indefinite" />
+  </path>
+  <circle cx="120" cy="45" r="3" fill="#ff9a52">
+    <animate attributeName="cx" values="120;780;120" dur="9s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="45;135;45" dur="9s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="780" cy="135" r="2" fill="#ffffff" opacity="0.7">
+    <animate attributeName="cx" values="780;120;780" dur="11s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="135;45;135" dur="11s" repeatCount="indefinite" />
+  </circle>
+
+  <text x="450" y="122" text-anchor="middle" fill="url(#name)" stroke="#ff741c" stroke-opacity="0.35" stroke-width="0.6" filter="url(#glow)"
+        font-family="'Bodoni MT', Didot, 'Times New Roman', serif" font-size="92" font-weight="700" letter-spacing="16">KARTHIK</text>
 </svg>
