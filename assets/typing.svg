@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="64" viewBox="0 0 900 64" role="img" aria-labelledby="title description">
+  <title id="title">Engineering student and software developer</title>
+  <desc id="description">An animated name and role displayed across a transparent background.</desc>
+  <defs>
+    <clipPath id="type-window">
+      <rect x="34" y="8" width="0" height="48">
+        <animate attributeName="width" values="0;0;620;620;0" keyTimes="0;0.08;0.5;0.86;1" dur="8s" repeatCount="indefinite" />
+      </rect>
+    </clipPath>
+  </defs>
+  <text x="34" y="42" clip-path="url(#type-window)" fill="#FF741C" font-family="Inter, Segoe UI, sans-serif" font-size="24" font-weight="600">ENGINEERING STUDENT · SOFTWARE DEVELOPER</text>
+  <rect x="34" y="17" width="9" height="31" rx="1" fill="#FF9A52">
+    <animate attributeName="x" values="34;34;654;654;34" keyTimes="0;0.08;0.5;0.86;1" dur="8s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="1;0;1" dur="0.85s" repeatCount="indefinite" />
+  </rect>
+</svg>
